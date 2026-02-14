@@ -1,0 +1,4 @@
+gradio
+lightgbm
+numpy
+scikit-learn
